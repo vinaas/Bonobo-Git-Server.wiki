@@ -18,6 +18,13 @@
   * yaml front matter có mô tả như sau:
 
 
+#### Tính năng 2.1: 3 group mặc định
+  * user_admin: cho phép thấy tất cả files trong git
+  * user_dev: cho cho phép thấy (.html,.css,.js, .md, .eco, .coffee,...) phục vụ cho giao diện
+  * user_staff: chỉ cho phép thấy: .md 
+  * tạo thêm trang list để quản lý danh sách sản phẩm, bài viết, ... nhanh chóng
+  * tạo thêm trang search 
+
 
 
 
